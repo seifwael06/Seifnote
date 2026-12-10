@@ -1,0 +1,28 @@
+{
+  "name": "chainnote-guestbook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.cjs",
+    "node": "hardhat node --hostname 127.0.0.1",
+    "deploy": "hardhat run scripts/deploy.cjs --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-sepolia.cjs --network sepolia",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "hardhat test",
+    "test:network": "node --test test/network.test.mjs test/chains.test.mjs test/posts.test.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.13.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "@vitejs/plugin-react": "4.3.4",
+    "chai": "4.5.0",
+    "hardhat": "2.22.18",
+    "vite": "5.4.14"
+  }
+}
